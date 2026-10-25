@@ -9,7 +9,7 @@
     {
       "name": "ffhs-studium",
       "source": "./plugins/ffhs-studium",
-      "description": "Obsidian-Vault aus einem Modulplan bauen, PVA-Vorbereitungsaufträge eintragen, Leseaufträge zu Konzeptnotizen aufarbeiten und auf Wunsch einen Spickzettel nachfüllen"
+      "description": "Obsidian-Vault aus einem Modulplan bauen, PVA-Vorbereitungsaufträge eintragen, Leseaufträge zu Konzeptnotizen aufarbeiten, auf Wunsch einen Spickzettel nachfüllen und Konzepte im sokratischen Sparring erarbeiten"
     }
   ]
 }

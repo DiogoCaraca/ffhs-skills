@@ -41,7 +41,9 @@ beim Nachschlagen im Buch ins Leere führt, kostet in einer Open-Book-Prüfung Z
 eine erfundene Fachaussage wird gelernt.
 
 **Was dieser Skill nicht tut:** Er löst keine Aufgaben und rät keine Kapitelnummern. Wo
-das Lehrmittel ein Lernziel nicht abdeckt, benennt er die Lücke, statt sie zu füllen.
+das Lehrmittel ein Lernziel nicht abdeckt, benennt er die Lücke, statt sie zu füllen. Ist
+die Notiz in Ordnung und die Person versteht das Konzept trotzdem nicht, hilft keine neue
+Fassung: Dafür ist das Sparring im Skill `socrates` da.
 
 Kommt der Leseauftrag als Teil eines ganzen Vorbereitungsauftrags für eine PVA (mit
 weiteren Aufträgen, Abgaben, Terminen), führt der Skill `pva-vorbereitung` und ruft diesen

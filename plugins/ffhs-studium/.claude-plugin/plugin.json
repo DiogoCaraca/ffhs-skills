@@ -1,7 +1,7 @@
 {
   "name": "ffhs-studium",
-  "version": "1.3.0",
-  "description": "Vier Skills für das Selbststudium: aus einem Modulplan ein Obsidian-Notizengerüst bauen, PVA-Vorbereitungsaufträge darin eintragen, Leseaufträge aus den Lehrmittel-PDFs zu verständlichen Konzeptnotizen aufarbeiten und auf Wunsch einen druckfertigen Spickzettel laufend nachfüllen.",
+  "version": "1.4.0",
+  "description": "Fünf Skills für das Selbststudium: aus einem Modulplan ein Obsidian-Notizengerüst bauen, PVA-Vorbereitungsaufträge darin eintragen, Leseaufträge aus den Lehrmittel-PDFs zu verständlichen Konzeptnotizen aufarbeiten, auf Wunsch einen druckfertigen Spickzettel laufend nachfüllen und schwierige Konzepte im sokratischen Sparring selbst erarbeiten.",
   "author": {
     "name": "Diogo Caraça",
     "url": "https://github.com/DiogoCaraca"
@@ -17,6 +17,8 @@
     "pva",
     "leseauftrag",
     "zusammenfassung",
-    "spickzettel"
+    "spickzettel",
+    "sokratisch",
+    "sparring"
   ]
 }

@@ -1,16 +1,18 @@
 # FFHS-Skills für Claude Code
 
-Vier Skills, die das Selbststudium in Obsidian organisieren: Der erste baut aus einem
+Fünf Skills, die das Selbststudium in Obsidian organisieren: Der erste baut aus einem
 Modulplan ein Notizengerüst, der zweite trägt vor jeder Präsenzveranstaltung die Aufträge
 und Lernziele ein, der dritte liest die Lehrmittel-Kapitel und schreibt daraus
 verständliche Zusammenfassungen. Der vierte ist optional und füllt einen druckfertigen
-Spickzettel für Kurztests und Open-Book-Prüfungen laufend nach.
+Spickzettel für Kurztests und Open-Book-Prüfungen laufend nach. Der fünfte hilft, wenn ein
+Konzept trotz Notiz nicht klickt: Er erklärt nicht noch einmal, sondern fragt dich im
+sokratischen Sparring dahin, dass du es selbst verstehst.
 
 Gedacht für Mitstudierende, die mit Claude Code und Obsidian arbeiten.
 
 ---
 
-## Was die vier Skills machen
+## Was die fünf Skills machen
 
 ### `obsidian-modul-vault`
 
@@ -78,6 +80,29 @@ leerer Spickzettel-Ordner darin. Dann fragt Claude beim ersten Mal, ob du ihn na
 haben willst, und merkt sich die Antwort als `nachfuellen: ja` oder `nein` in
 `_Ueber Spickzettel-Print.md`. Umentscheiden kannst du jederzeit, indem du die Zeile änderst.
 
+### `socrates`
+
+Für die Momente, in denen ein Konzept sauber in der Notiz steht und trotzdem nicht klickt.
+Eine weitere Zusammenfassung hilft dann selten. Der Skill macht stattdessen eine
+Sparring-Session nach der sokratischen Methode: Claude erklärt nicht, sondern fragt.
+
+- holt zuerst ab, was du schon verstehst, und findet die Stelle, an der es hakt
+- prüft deine Antworten mit Rückfragen, Gegenbeispielen und konkreten Fällen, bis du
+  selbst merkst, wo deine Vorstellung nicht hält
+- eine Frage pro Nachricht, und du steuerst mit **Tipp** (ein Schritt Hilfe),
+  **Auflösen** (direkt erklärt) und **Stopp** (Zusammenfassung)
+- am Ende fasst du das Konzept in eigenen Worten zusammen und löst einen neuen Fall
+- alles auf Grundlage deiner Lernziele, des Lehrmittels und deiner Konzeptnotizen, mit
+  Seitenangaben zum Nachschlagen
+
+Danach schlägt Claude vor, was in den Vault soll: offene Punkte, eine Frage für die
+Präsenz, eine gezielte Ergänzung der Notiz oder das Häkchen beim Lernziel. Geschrieben
+wird nur, was du bestätigst, und die Notiz wird nicht neu geschrieben.
+
+Starten mit dem Thema dahinter: `/ffhs-studium:socrates Eigenwerte`. Es greift auch, wenn
+du „lass uns den Paketfilter sokratisch durchgehen" oder „prüf, ob ich Hashing wirklich
+verstanden habe" schreibst.
+
 ---
 
 ## Installation
@@ -110,7 +135,7 @@ Prüfen, ob es geklappt hat:
 claude plugin details ffhs-studium
 ```
 
-Unter `Component inventory` muss `Skills (4)` stehen.
+Unter `Component inventory` muss `Skills (5)` stehen.
 
 Das war's. Die Skills greifen ab jetzt automatisch, sobald du in einer Session einen
 Modulplan hochlädst, einen PVA-Auftrag reinkopierst oder ein Kapitel zusammenfassen lässt.
@@ -120,6 +145,7 @@ Du kannst sie auch direkt aufrufen:
 - `/ffhs-studium:pva-vorbereitung`
 - `/ffhs-studium:leseauftrag`
 - `/ffhs-studium:spickzettel`
+- `/ffhs-studium:socrates <Thema>`
 
 ---
 
@@ -153,18 +179,19 @@ claude plugin uninstall ffhs-studium@ffhs-skills
 Falls du Git nicht eingerichtet hast, geht es auch von Hand:
 
 1. Oben auf **Code → Download ZIP** klicken und entpacken.
-2. Aus dem entpackten Ordner die vier Ordner
+2. Aus dem entpackten Ordner die fünf Ordner
    `plugins/ffhs-studium/skills/obsidian-modul-vault`,
    `plugins/ffhs-studium/skills/pva-vorbereitung`,
-   `plugins/ffhs-studium/skills/leseauftrag` und
-   `plugins/ffhs-studium/skills/spickzettel`
-   kopieren. Alle vier, sie verweisen aufeinander.
+   `plugins/ffhs-studium/skills/leseauftrag`,
+   `plugins/ffhs-studium/skills/spickzettel` und
+   `plugins/ffhs-studium/skills/socrates`
+   kopieren. Alle fünf, sie verweisen aufeinander.
 3. Einfügen in `~/.claude/skills/` (Windows: `C:\Users\DEIN-NAME\.claude\skills\`).
    Den Ordner `skills` notfalls anlegen.
 4. Claude Code neu starten.
 
 Die Skills heissen dann ohne Präfix `obsidian-modul-vault`, `pva-vorbereitung`,
-`leseauftrag` und `spickzettel`.
+`leseauftrag`, `spickzettel` und `socrates`.
 
 Nachteil: Updates musst du jedes Mal selbst nachziehen. Der Weg über den Marketplace
 oben ist der bessere.
