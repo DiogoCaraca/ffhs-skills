@@ -57,7 +57,8 @@ Fehlt der Auftrag oder das Lehrmittel, danach fragen, bevor irgendetwas geschrie
 
 ### Phase 2 - Lernziele und Aufträge eintragen
 
-1. **LE-Übersicht** in `01_Lerneinheiten`: Lernziele wörtlich als Checkliste. Stichworte
+1. **LE-Übersicht** in `01_Lerneinheiten`: Lernziele wörtlich als Checkliste, je Lernziel
+   eine Zeile und nichts darunter. Stichworte
    aus dem Modulplan, die dort schon stehen, weichen dem Wortlaut des Auftrags, Abgehaktes
    bleibt abgehakt. Überblick, Konzepte und Lehrmittel füllt Phase 3.
 2. **PVA-Ordner** `03_PVA/PVAx/` mit Vorbereitungs-, Präsenz- und Nachbereitungsnotiz
@@ -154,7 +155,9 @@ Danach im Chat berichten:
 die Person ihren Fortschritt misst, und meist prüfungsnäher formuliert als der Modulplan.
 Sie stehen genau einmal, nämlich dort, wo auch die Konzepte und das Lehrmittel stehen. Ein
 Lernziel ohne zugehörige Konzeptnotiz ist entweder eine Lücke im Lehrmittel oder eine
-fehlende Notiz - beides muss sichtbar sein.
+fehlende Notiz - beides muss sichtbar sein, und zwar unter „Lücken im Lehrmittel" und
+„Noch ohne Notiz". Die Lernziel-Liste selbst bleibt schlicht: unter einem Lernziel stehen
+weder Notiz-Links noch ein Stand.
 
 **Aufträge in die PVA-Ordner.** Was im Auftrag als Handlung steht - installieren, lesen,
 Kontrollfragen lösen, im Forum fragen, abgeben - wird zur Checkliste in der

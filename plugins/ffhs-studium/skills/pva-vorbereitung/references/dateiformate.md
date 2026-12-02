@@ -60,9 +60,7 @@ Vorbereitung: [[PVA1 - Vorbereitung]]
 ## Lernziele
 
 - [ ] Geradengleichungen in Parameterform, in der Ebene und im Raum
-  Notizen: [[Parameterform einer Geraden]], [[Parameterform einer Ebene]]
 - [ ] Schnittpunkte zweier Geraden, Durchstosspunkt einer Geraden durch eine Ebene
-  Noch offen.
 
 ## Überblick
 
@@ -110,7 +108,7 @@ $$\cos\varphi = \frac{v \cdot w}{\|v\|\,\|w\|} \qquad \sin\varphi = \frac{\det(v
 
 | Abschnitt | Inhalt |
 |---|---|
-| `## Lernziele` | wörtlich aus dem Auftrag, als Checkliste. Ein Lernziel, das nur ein Leseauftrag nennt, steht mit Vermerk in derselben Liste. Sobald Notizen da sind, steht unter jedem Lernziel eingerückt, welche Notizen es abdecken oder dass es noch offen ist. |
+| `## Lernziele` | wörtlich aus dem Auftrag, als Checkliste. Ein Lernziel, das nur ein Leseauftrag nennt, steht mit Vermerk in derselben Liste. Jedes Lernziel ist eine Zeile, darunter steht nichts: keine Notiz-Links, kein „Noch offen". Welche Notizen es gibt, zeigen `## Überblick` und `## Konzepte`, was fehlt, steht unter „Noch ohne Notiz" und „Lücken im Lehrmittel". Stehen in einem älteren Vault schon Zeilen unter den Lernzielen, bleiben sie, werden aber nicht ergänzt. |
 | `## Überblick` | Der rote Faden in ein bis zwei Absätzen Klartext, für jemanden, der den Stoff noch nicht kennt: worum es geht, welches Problem die Lerneinheit löst, wie die Konzepte aufeinander aufbauen. Jede Konzeptnotiz ist an der Stelle verlinkt, an der sie im Gedankengang vorkommt. Das ergibt die Lesereihenfolge. Greift der Gedankengang auf eine spätere Notiz vor, steht sie als eigene Zeile „Lesereihenfolge" darunter. Dann die Zeile „Vorausgesetzt": was das Kapitel aus früheren Kapiteln als bekannt annimmt, in wenigen Sätzen mit Fundstelle. |
 | `## Konzepte` | die Notizen gruppiert, dazu die Tabellen, die mehrere Begriffe nebeneinanderstellen: Vergleiche (drei Verfahren nach denselben Kriterien) und Zuordnungen (welche Lage verlangt welches Verfahren). Unter „Noch ohne Notiz" die Begriffe, die ein Lernziel verlangt und die noch keine Notiz haben. |
 | `## Merksatz` | optional, nur wenn das Kapitel wirklich eine tragende Idee hat: eine Aussage des Buchs aus dem Kern-Stoff, mit Seite, ohne eigene Übertragung. Höchstens einer pro Lerneinheit, sonst ist es keiner. |
