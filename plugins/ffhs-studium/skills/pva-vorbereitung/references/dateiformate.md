@@ -23,10 +23,11 @@ der noch fehlt, darf angefügt werden. Was am Format abweicht und stört, gehör
 Bericht, nicht in einen stillen Umbau. Ein sachlicher Fehler in einer bestehenden Datei
 (eine falsche Kapitelangabe) wird berichtigt und im Bericht genannt.
 
-Drei Dinge übernimmt eine neue Datei nicht, auch wenn ältere Dateien des Vaults sie haben:
-Zeilen unter den Lernzielen, Lernziele einzelner Aufträge in der LE-Übersicht und einen
-Abschnitt `## Lektüre` in der Vorbereitungsnotiz. Die älteren Dateien bleiben, wie sie
-sind, und werden an diesen Stellen nicht ergänzt.
+Vier Dinge übernimmt eine neue Datei nicht, auch wenn ältere Dateien des Vaults sie haben:
+Zeilen unter den Lernzielen, Lernziele einzelner Aufträge in der LE-Übersicht, einen
+Abschnitt `## Lektüre` in der Vorbereitungsnotiz und einen Phasenordner, in dem nur die
+Notiz liegt. Die älteren Dateien bleiben, wie und wo sie sind, und werden an diesen
+Stellen nicht ergänzt.
 
 ---
 
@@ -130,22 +131,43 @@ ersten Leseauftrag und deckt ab, was gelesen wurde.
 
 ## PVA-Dateien
 
-**Drei** Dateien pro Präsenzveranstaltung, in drei Phasenordnern. Sie sind so lang, wie
-die Aufträge und ihre Bearbeitung es verlangen, und enthalten sonst nichts.
+**Drei** Notizen pro Präsenzveranstaltung, eine je Phase. Sie liegen direkt im Ordner der
+PVA. Sie sind so lang, wie die Aufträge und ihre Bearbeitung es verlangen, und enthalten
+sonst nichts.
 
 ```
 03_PVA/PVA1/
-├── 01_Vorbereitung/PVA1 - Vorbereitung.md
-├── 02_PVA/PVA1 - Praesenznotizen.md
-└── 03_Nachbereitung/PVA1 - Nachbereitung.md
+├── PVA1 - Vorbereitung.md
+├── PVA1 - Praesenznotizen.md
+└── PVA1 - Nachbereitung.md
 ```
 
+**Ein Phasenordner entsteht erst, wenn eine Phase mehr braucht als ihre Notiz:** ein
+Dokument (Folien, PDF, Word), ein Bild, eine zweite Notiz. Dann zieht die Notiz mit den
+weiteren Dateien in den Ordner ihrer Phase. Die anderen Phasen bleiben, wie sie sind:
+
+```
+03_PVA/PVA3/
+├── 01_Vorbereitung/
+│   ├── PVA3 - Vorbereitung.md
+│   └── Betriebssystemhaertung_4.pdf
+├── PVA3 - Praesenznotizen.md
+└── PVA3 - Nachbereitung.md
+```
+
+Die Phasenordner heissen `01_Vorbereitung`, `02_PVA` und `03_Nachbereitung`. Die Notiz
+behält beim Umzug ihren Namen, Wikilinks auf sie gelten weiter, weil Obsidian über den
+Dateinamen auflöst und nicht über den Pfad. Liegt im PVA-Ordner eine lose Datei, die eine
+der drei Notizen einbindet oder verlinkt (ein eingefügtes Bild, ein abgelegtes PDF), zieht
+sie mit dieser Notiz in den Phasenordner. Ein Phasenordner, in dem nur die Notiz liegt,
+wird nicht angelegt: Er ist ein Klick ohne Inhalt.
+
 **Keine `PVAx - Uebersicht.md`.** Ein Hub, der nur Termin und drei Links auf die
-Nachbarordner trägt, ist ein Klick ohne Inhalt - die Struktur einer PVA ist
+Phasennotizen trägt, ist ebenfalls ein Klick ohne Inhalt - der Ordner einer PVA ist
 selbsterklärend. Termin und Fragen stehen in den Präsenznotizen, die Lerneinheit im
 Frontmatter.
 
-**Diese Ordner sind Arbeitsablagen.** Sie tragen, was **abzuarbeiten** ist: die Aufträge,
+**Die PVA-Ordner sind Arbeitsablagen.** Sie tragen, was **abzuarbeiten** ist: die Aufträge,
 deren eigene Lernziele und ihre Bearbeitung. Die Lernziele der PVA, die Theorie, die
 Fundstellen im Lehrmittel und dessen Lücken stehen in der LE-Übersicht und den
 Konzeptnotizen - dort sucht man sie im Semester und vor der Prüfung.
@@ -219,7 +241,7 @@ Was unter den Lernzielen steht, hängt von der Art des Auftrags ab:
 | Der Auftrag verlangt | Bearbeitung |
 |---|---|
 | Geschriebenes in der Notiz (Bulletpoints, Begriffsliste, Konzept, Text) | Platz dafür, leer gelassen. Verlangt der Auftrag mehrere Ergebnisse, je eine leere `###`-Überschrift. |
-| ein eigenes Dokument (Folien, PDF, Word) | ein Link auf das Dokument. Es liegt im selben Ordner wie die Vorbereitungsnotiz. Der Link steht, sobald die Datei dort liegt oder der Auftrag den Dateinamen vorgibt. |
+| ein eigenes Dokument (Folien, PDF, Word) | ein Link auf das Dokument. Es liegt mit der Vorbereitungsnotiz im Phasenordner `01_Vorbereitung`, der dafür entsteht. Der Link steht, sobald die Datei dort liegt oder der Auftrag den Dateinamen vorgibt. |
 | nichts Geschriebenes (Lektüre, Video, Selbsttest, Forum) | nichts, oder eine Anmerkung in einer Zeile, etwa eine Abgabefrist |
 
 Ein Auftrag ohne eigene Lernziele und ohne Bearbeitung bekommt keinen Abschnitt, die Zeile

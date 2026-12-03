@@ -131,14 +131,20 @@ Der PVA-Bereich ist nach Präsenzveranstaltungen und deren drei Phasen geglieder
 03_PVA/
 ├── _Ueber 03_PVA.md
 └── PVA1/
-    ├── 01_Vorbereitung/   Auftrag vor der PVA: Leseauftrag, Aufgaben
-    ├── 02_PVA/            Termin, Fragen fuer die Praesenz, Mitschrift
-    └── 03_Nachbereitung/  Auftrag nach der PVA
+    ├── PVA1 - Vorbereitung.md      Auftrag vor der PVA: Leseauftrag, Aufgaben
+    ├── PVA1 - Praesenznotizen.md   Termin, Fragen fuer die Praesenz, Mitschrift
+    └── PVA1 - Nachbereitung.md     Auftrag nach der PVA
 ```
 
-Drei Dateien, eine pro Phase. **Keine `PVAx - Uebersicht.md`** - ein Hub, der nur Termin und
-drei Links auf die Nachbarordner trägt, ist ein Klick ohne Inhalt. Termin und Fragen stehen
-in den Präsenznotizen, die zugehörige Lerneinheit im Frontmatter (`LE:`).
+Drei Notizen, eine pro Phase, direkt im Ordner der PVA. **Phasenordner gibt es beim
+Gerüstbau nicht.** Ein Ordner `01_Vorbereitung`, `02_PVA` oder `03_Nachbereitung` entsteht
+erst, wenn eine Phase neben ihrer Notiz weitere Dateien braucht (Dokument zur Abgabe,
+Bild, zweite Notiz). Dann zieht die Notiz mit hinein, das erledigt der Skill
+`pva-vorbereitung`. `_Ueber 03_PVA.md` erklärt diese Regel in zwei Sätzen.
+
+**Keine `PVAx - Uebersicht.md`** - ein Hub, der nur Termin und drei Links auf die
+Phasennotizen trägt, ist ein Klick ohne Inhalt. Termin und Fragen stehen in den
+Präsenznotizen, die zugehörige Lerneinheit im Frontmatter (`LE:`).
 
 **Die PVA-Ordner sind Arbeitsablagen, keine Inhaltsablagen.** Sie tragen, was
 **abzuarbeiten** ist. Die Lernziele der PVA, Theorie und Lehrmittel-Lücken gehören in die

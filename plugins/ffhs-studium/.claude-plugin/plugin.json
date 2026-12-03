@@ -1,6 +1,6 @@
 {
   "name": "ffhs-studium",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Fünf Skills für das Selbststudium: aus einem Modulplan ein Obsidian-Notizengerüst bauen, PVA-Vorbereitungsaufträge darin eintragen, Leseaufträge aus den Lehrmittel-PDFs zu verständlichen Konzeptnotizen aufarbeiten, auf Wunsch einen druckfertigen Spickzettel laufend nachfüllen und schwierige Konzepte im sokratischen Sparring selbst erarbeiten.",
   "author": {
     "name": "Diogo Caraça",

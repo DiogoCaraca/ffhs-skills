@@ -72,7 +72,11 @@ Fehlt der Auftrag oder das Lehrmittel, danach fragen, bevor irgendetwas geschrie
    je Lernziel eine Zeile und nichts darunter. Stichworte aus dem Modulplan, die dort
    schon stehen, weichen dem Wortlaut des Auftrags, Abgehaktes bleibt abgehakt. Überblick,
    Konzepte und Lehrmittel füllt Phase 3.
-2. **PVA-Ordner** `03_PVA/PVAx/` mit Vorbereitungs-, Präsenz- und Nachbereitungsnotiz
+2. **PVA-Ordner** `03_PVA/PVAx/` mit Vorbereitungs-, Präsenz- und Nachbereitungsnotiz.
+   Die drei Notizen liegen direkt darin, ohne Unterordner. Ein Phasenordner
+   (`01_Vorbereitung`, `02_PVA`, `03_Nachbereitung`) entsteht erst, wenn eine Phase neben
+   ihrer Notiz weitere Dateien braucht, etwa ein Dokument zur Abgabe oder ein Bild. Dann
+   zieht die Notiz mit hinein.
 3. **Vorbereitungsnotiz**: oben die Aufträge als kurze Checkliste, Erledigtes abgehakt.
    Darunter Auftrag für Auftrag ein Abschnitt: zuerst die Lernziele, die der Auftrag
    selbst nennt, dann die Bearbeitung. Die Aufgaben löst der Skill nicht, der Platz für
@@ -232,8 +236,12 @@ und „Stoff dazu"-Verweise in der Checkliste machen sie lang und unübersichtli
 Person bearbeitet dort Aufträge. Die Theorie liest sie in der LE-Übersicht und den
 Konzeptnotizen, und von dort geht sie ins Lehrmittel.
 
-**Eine PVA-Übersichtsdatei anlegen.** Ein Hub mit Termin und drei Links auf Nachbarordner
-ist ein Klick ohne Inhalt. Die Ordnerstruktur einer PVA ist selbsterklärend.
+**Eine PVA-Übersichtsdatei anlegen.** Ein Hub mit Termin und drei Links auf die
+Phasennotizen ist ein Klick ohne Inhalt. Der Ordner einer PVA ist selbsterklärend.
+
+**Phasenordner für eine einzelne Notiz anlegen.** `01_Vorbereitung/PVA1 - Vorbereitung.md`
+ist ein Ordner mit einer Datei darin, also ein Klick mehr ohne Gewinn. Die Notiz liegt
+direkt im PVA-Ordner. Der Phasenordner kommt, sobald eine zweite Datei dazukommt.
 
 **PVA-Ordner auf Vorrat anlegen.** Leere Ordner für PVA 2 bis 5 sind Attrappen. Ein
 PVA-Ordner entsteht, wenn sein Auftrag kommt.
