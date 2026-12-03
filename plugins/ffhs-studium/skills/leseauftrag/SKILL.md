@@ -93,8 +93,21 @@ Gelesen wird, was der Auftrag nennt. Will die Person nur einen Abschnitt eines K
 wird dieser vollständig gelesen und der Rest überflogen. Ein zweites Lehrmittel des Moduls
 kommt nur dazu, wenn das genannte eine Lücke lässt.
 
+**Schon gewichtet?** Vor dem Lesen in der Kapitellandkarte des Lehrmittels (`07_Quellen`)
+nachsehen, ob das Kapitel unter `## Gewichtung` steht. Dann ist es schon einmal
+vollständig gelesen worden, und es genügt, die Seiten zu lesen, die der jetzige Auftrag
+braucht:
+
+- **dieselben Lernziele** (eine Notiz neu schreiben oder ergänzen): die Blöcke mit Kern
+  und Überblick, die zur Notiz gehören
+- **ein neues Lernziel**: alle Blöcke, die es berühren könnte, auch übersprungene. Die
+  Gewichte galten für andere Lernziele. Im Zweifel den Block lesen.
+
+Die Tabelle sagt nur, wo etwas steht. Was in die Notiz kommt, stammt aus den gelesenen
+Seiten, nie aus der Tabelle. Fehlt das Kapitel dort, wird es vollständig gelesen.
+
 **Fertig, wenn** jedes Kapitel des Auftrags mit echter Nummer und Seitenbereich gefunden
-und jeder Abschnitt darin gelesen ist.
+und jeder Abschnitt darin gelesen ist oder schon gewichtet war.
 
 ### 3 - Lernziele abgleichen
 
@@ -285,8 +298,13 @@ Im Vault nachtragen (Formate in `pva-vorbereitung/references/dateiformate.md`):
   sind. Zeilen, die schon dastehen, bleiben.
 - **Kapitellandkarte** des Lehrmittels in `07_Quellen`: Auflage des PDF, echte
   Kapitelnummern und Seiten, Befunde der Volltextsuche, Druckfehler und verstümmelte
-  Stellen
-- **Lesetabelle** der Vorbereitungsnotiz, falls es eine gibt: Spalte `Gewicht` aus Schritt 3
+  Stellen. Dazu unter `## Gewichtung` die Blöcke aus Schritt 3 mit Seiten und Gewicht und
+  die Zeile, für welche PVA oder welchen Auftrag gewichtet wurde. Steht das Kapitel schon
+  dort, die Tabelle nachführen statt eine zweite anzulegen: Ein Block behält das höchste
+  Gewicht, das er bisher bekommen hat.
+- **Vorbereitungsnotiz**: nichts. Kapitel, Seiten und Gewichte stehen dort nicht, auch
+  wenn eine ältere Vorbereitungsnotiz des Vaults eine Lesetabelle hat. Die Gewichtung
+  geht in die Kapitellandkarte und in den Bericht.
 - **Präsenznotiz**, falls es eine gibt: Lücken, die weder Buch noch Auftrag schliessen,
   als Fragen für die Präsenz
 - Führt der Vault ein Log zur KI-Nutzung, eine Zeile ergänzen.
@@ -351,6 +369,6 @@ allgemeinem Wissen zu füllen. Lücke benennen, Suchrichtung angeben.
   Notizen stehen. Mit `--quellentreue` die Prüfliste der Kausal- und Absolutwörter.
 - `assets/Template - Konzeptnotiz.md` - Vorlage.
 - `pva-vorbereitung/references/dateiformate.md` - LE-Übersicht, Kapitellandkarte,
-  Vorbereitungsnotiz (Nachbarskill).
+  Präsenznotiz (Nachbarskill).
 - `spickzettel/SKILL.md` (Nachbarskill) - Spickzettel nachfüllen, nur wenn der Vault einen
   Spickzettel-Ordner hat.

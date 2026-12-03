@@ -13,15 +13,9 @@ Lernziele und Theorie: [[LE<n> - Uebersicht]]
 
 - [ ] 
 
-## Lektüre <Buch>
+## <Auftrag>
 
-<Kapitelversatz hier nennen, falls Auftrag und Buch abweichen.>
+**Lernziele**
 
-Die Konzeptnotizen fassen zusammen, was als Kern oder Überblick markiert ist.
-
-| Kapitel | Titel | Seiten | Gewicht | |
-|---|---|---|---|---|
-| | | | | [ ] |
-
-## Bearbeitung
+- [ ] 
 

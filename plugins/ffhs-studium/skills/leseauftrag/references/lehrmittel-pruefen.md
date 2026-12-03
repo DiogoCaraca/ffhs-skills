@@ -72,7 +72,7 @@ in Kapitel 9. Die Ursache steht meist im Vorwort (Suche nach „Vorwort zur"):
 Alles danach rutscht um eine Nummer. In diesem Fall:
 
 - die **Buchnummern** verwenden, sie sind die überprüfbaren
-- den Versatz in der Vorbereitungsnotiz und in der Kapitellandkarte benennen
+- den Versatz in der LE-Übersicht unter `## Lehrmittel` und in der Kapitellandkarte benennen
 - die Ursache nennen, damit die Person es einordnen kann
 
 Stimmen Nummer und Titel überein, ist nichts zu tun. Geprüft haben muss man es.

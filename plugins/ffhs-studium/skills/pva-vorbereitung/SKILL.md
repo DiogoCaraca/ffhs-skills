@@ -1,6 +1,6 @@
 ---
 name: pva-vorbereitung
-description: Bearbeitet den Vorbereitungsauftrag für eine Präsenzveranstaltung (PVA) und trägt ihn in einen bestehenden Obsidian-Modul-Vault ein. Aus dem Moodle-Auftrag entstehen die Lernziele in der LE-Übersicht, die Vorbereitungsnotiz mit allen Aufträgen als Checkliste und der Lesetabelle, Präsenz- und Nachbereitungsnotiz und das Python-Cheatsheet. Die Leseaufträge darin arbeitet der Skill leseauftrag auf, den dieser Skill dafür aufruft. Hat der Vault einen Spickzettel-Ordner, füllt danach der Skill spickzettel den Spickzettel nach. Nutze diesen Skill, wenn jemand einen Vorbereitungsauftrag, die Aufträge, einen Selbsttest oder die Lernziele einer PVA hochlädt oder einfügt, auch wenn nur "bereite die PVA vor" oder "trag das in Obsidian ein" gesagt wird und auch wenn der Auftrag nur aus einem Leseauftrag besteht.
+description: Bearbeitet den Vorbereitungsauftrag für eine Präsenzveranstaltung (PVA) und trägt ihn in einen bestehenden Obsidian-Modul-Vault ein. Aus dem Moodle-Auftrag entstehen die Lernziele der PVA in der LE-Übersicht, die Vorbereitungsnotiz mit den Aufträgen als Checkliste und je Auftrag seinen eigenen Lernzielen und dem Platz für die Bearbeitung, Präsenz- und Nachbereitungsnotiz und das Python-Cheatsheet. Die Leseaufträge darin arbeitet der Skill leseauftrag auf, den dieser Skill dafür aufruft. Hat der Vault einen Spickzettel-Ordner, füllt danach der Skill spickzettel den Spickzettel nach. Nutze diesen Skill, wenn jemand einen Vorbereitungsauftrag, die Aufträge, einen Selbsttest oder die Lernziele einer PVA hochlädt oder einfügt, auch wenn nur "bereite die PVA vor" oder "trag das in Obsidian ein" gesagt wird und auch wenn der Auftrag nur aus einem Leseauftrag besteht.
 ---
 
 # PVA-Vorbereitungsaufgabe bearbeiten
@@ -10,8 +10,9 @@ description: Bearbeitet den Vorbereitungsauftrag für eine Präsenzveranstaltung
 Vor jeder Präsenzveranstaltung gibt es einen Auftrag: Lernziele, Kapitel im Lehrmittel,
 Videos, Aufgaben, manchmal eine Abgabe. Dieser Skill verwandelt ihn in zwei Dinge:
 
-- die **Arbeitsliste** der PVA: was abzuarbeiten ist, als Checkliste im PVA-Ordner
-- den **Stoff** der Lerneinheit: Lernziele in der LE-Übersicht, die Theorie als
+- die **Arbeitsliste** der PVA: was abzuarbeiten ist, als Checkliste im PVA-Ordner, dazu
+  je Auftrag seine eigenen Lernziele und der Platz für die Bearbeitung
+- den **Stoff** der Lerneinheit: Lernziele der PVA in der LE-Übersicht, die Theorie als
   Konzeptnotizen. Die Konzeptnotizen schreibt der Skill `leseauftrag`, den dieser Skill
   für jeden Leseauftrag aufruft.
 
@@ -23,9 +24,10 @@ Seite.
 kennt den Stoff noch nicht. Die Konzeptnotizen erklären ihn, die LE-Übersicht zeigt den
 roten Faden und führt in Lesereihenfolge durch die Notizen.
 
-**Die Arbeitsablagen sind schlank.** Die PVA-Dateien sind Checklisten und Tabellen: Beim
-Öffnen muss sofort klar sein, was zu tun ist. Erklärt wird dort nichts. Die Formate in
-`references/dateiformate.md` sind deshalb verbindlich.
+**Die Arbeitsablagen sind schlank.** Die PVA-Dateien sind Checklisten und Platz für die
+Bearbeitung: Beim Öffnen muss sofort klar sein, was zu tun ist. Erklärt wird dort nichts,
+und vom Lehrmittel steht dort nichts. Die Formate in `references/dateiformate.md` sind
+deshalb verbindlich.
 
 **Was dieser Skill nicht tut:** Er löst die Aufgaben nicht, erfindet keine Fachinhalte und
 rät keine Kapitelnummern.
@@ -43,12 +45,21 @@ Aus dem Auftrag (Screenshot, Text, PDF, Moodle-Export) herausziehen:
 
 | Was | Wofür |
 |---|---|
-| **Lernziele wörtlich** | Checkliste in der LE-Übersicht, Filter für den Leseauftrag |
-| alle Aufträge, je mit Art (lesen, Video, Aufgabe, Abgabe) | Checkliste in der Vorbereitungsnotiz |
+| **Lernziele der PVA wörtlich**, aus dem Überblick über die ganze Vorbereitung | Checkliste in der LE-Übersicht, Filter für den Leseauftrag |
+| alle Aufträge, je mit Art (lesen, Video, Aufgabe, Abgabe) und ihren Schritten | Checkliste in der Vorbereitungsnotiz |
+| **Lernziele einzelner Aufträge wörtlich** | Vorbereitungsnotiz, im Abschnitt des Auftrags |
+| Was ein Auftrag als Ergebnis verlangt (Text in der Notiz, eigenes Dokument, nichts) | Bearbeitung im Abschnitt des Auftrags |
 | Leseauftrag: Buch, Kapitel, Titel, seine eigenen Lernziele und Aufgaben | Übergabe an den Skill `leseauftrag` |
 | Welche PVA, welche Lerneinheit | Ablageort, Verlinkung |
 | Bereits erledigte Schritte | als erledigt markieren, nicht erneut auflisten |
 | Abgaben, Fristen | nur wenn genannt |
+
+**Zwei Sorten Lernziele, zwei Orte.** Der Überblick über die ganze PVA-Vorbereitung nennt
+die Lernziele der PVA. Sie gehören in die LE-Übersicht. Ein einzelner Auftrag darin
+(Leseauftrag, Aufgabe, Selbsttest, Recherche) kann eigene Lernziele nennen. Sie gehören in
+die Vorbereitungsnotiz zu ihrem Auftrag und nicht in die LE-Übersicht. Kommt nur ein
+einzelner Auftrag ohne den Überblick, bleibt die Lernziel-Liste der LE-Übersicht, wie sie
+ist.
 
 Dann den Vault ansehen: Wo liegen `02_Konzepte`, `03_PVA`, die LE-Übersichten? Welche
 Konzeptnotizen existieren schon?
@@ -57,22 +68,27 @@ Fehlt der Auftrag oder das Lehrmittel, danach fragen, bevor irgendetwas geschrie
 
 ### Phase 2 - Lernziele und Aufträge eintragen
 
-1. **LE-Übersicht** in `01_Lerneinheiten`: Lernziele wörtlich als Checkliste, je Lernziel
-   eine Zeile und nichts darunter. Stichworte
-   aus dem Modulplan, die dort schon stehen, weichen dem Wortlaut des Auftrags, Abgehaktes
-   bleibt abgehakt. Überblick, Konzepte und Lehrmittel füllt Phase 3.
+1. **LE-Übersicht** in `01_Lerneinheiten`: die Lernziele der PVA wörtlich als Checkliste,
+   je Lernziel eine Zeile und nichts darunter. Stichworte aus dem Modulplan, die dort
+   schon stehen, weichen dem Wortlaut des Auftrags, Abgehaktes bleibt abgehakt. Überblick,
+   Konzepte und Lehrmittel füllt Phase 3.
 2. **PVA-Ordner** `03_PVA/PVAx/` mit Vorbereitungs-, Präsenz- und Nachbereitungsnotiz
-3. **Vorbereitungsnotiz**: jeder Auftrag als Checkbox, Erledigtes abgehakt
+3. **Vorbereitungsnotiz**: oben die Aufträge als kurze Checkliste, Erledigtes abgehakt.
+   Darunter Auftrag für Auftrag ein Abschnitt: zuerst die Lernziele, die der Auftrag
+   selbst nennt, dann die Bearbeitung. Die Aufgaben löst der Skill nicht, der Platz für
+   Geschriebenes bleibt leer.
 
 > [!important] Die PVA-Ordner sind Arbeitsablagen, keine Inhaltsablagen
-> Lernziele, Theorie, Konzeptlinks und Lehrmittel-Lücken gehören in die **LE-Übersicht**
-> und die Konzeptnotizen - dort sucht man sie im Semester und vor der Prüfung. In
-> `03_PVA/PVAx/` steht nur, was **abzuarbeiten** ist.
+> Die Lernziele der PVA, Theorie, Konzeptlinks, Fundstellen im Lehrmittel und dessen
+> Lücken gehören in die **LE-Übersicht** und die Konzeptnotizen - dort sucht man sie im
+> Semester und vor der Prüfung. In `03_PVA/PVAx/` steht nur, was **abzuarbeiten** ist.
 >
-> Konkret: Die Vorbereitungsnotiz führt die Auftragsschritte als Checkliste und die
-> Lesetabelle. Sie wiederholt die Lernziele **nicht** - sie verlinkt in der Kopfzeile auf
-> die LE-Übersicht, wo sie stehen. Eine Vorbereitungsnotiz, die man nach der Präsenz noch
-> braucht, ist falsch geschnitten.
+> Konkret: Die Vorbereitungsnotiz führt die Aufträge als kurze Checkliste und darunter je
+> Auftrag dessen eigene Lernziele und die Bearbeitung. Die Lernziele der PVA wiederholt
+> sie **nicht**, sie verlinkt in der Kopfzeile auf die LE-Übersicht. Einen Abschnitt zur
+> Lektüre hat sie nicht: keine Kapiteltabelle, keine Seiten, kein Hinweis, in welcher
+> Notiz der Stoff steht. Die Person liest die Theorie in der LE-Übersicht und den
+> Konzeptnotizen und geht von dort ins Lehrmittel.
 >
 > **Es gibt keine `PVAx - Uebersicht.md`.** Ein Hub, der nur Termin und drei Links trägt,
 > ist ein Klick ohne Inhalt. Termin und Fragen für die Präsenz stehen in den
@@ -90,16 +106,17 @@ berührt.
 
 Der Skill `leseauftrag` prüft die Kapitelnummern, liest die Kapitel, gewichtet sie nach
 den Lernzielen und schreibt die Konzeptnotizen. Er trägt auch Überblick, Konzeptlinks,
-Fundstellen und Lücken in die LE-Übersicht, die Kapitellandkarte und die Lesetabelle ein.
+Fundstellen und Lücken in die LE-Übersicht und die Kapitellandkarte ein, die Gewichtung
+der Kapitel in die Kapitellandkarte. In die Vorbereitungsnotiz schreibt er nichts.
 
 Die Konzeptnotizen nicht nebenbei aus diesem Skill heraus schreiben. Was ohne die
 Schreibregeln von `leseauftrag` entsteht, wird ein Spickzettel: korrekt, aber nur für den
 verständlich, der den Stoff schon kann. Die Person will mit den Notizen lernen.
 
-Danach jedes Lernziel und jeden Auftrag der PVA durchgehen: Gibt es eine Notiz, mit der
-man es lernen oder bearbeiten kann? Wenn nicht, steht der Begriff in der LE-Übersicht
-unter „Noch ohne Notiz", mit Fundstelle oder als Lücke, und der Auftrag bekommt in der
-Vorbereitungsnotiz den Hinweis, wo sein Stoff zu finden ist.
+Danach jedes Lernziel (der PVA und der einzelnen Aufträge) und jeden Auftrag durchgehen:
+Gibt es eine Notiz, mit der man es lernen oder bearbeiten kann? Wenn nicht, steht der
+Begriff in der LE-Übersicht unter „Noch ohne Notiz", mit Fundstelle oder als Lücke. In die
+Vorbereitungsnotiz kommt dazu kein Hinweis.
 
 Enthält der Auftrag keinen Leseauftrag, entfällt diese Phase.
 
@@ -151,18 +168,21 @@ Danach im Chat berichten:
 
 ## Inhaltsregeln
 
-**Lernziele wörtlich und vollständig - in die LE-Übersicht.** Sie sind der Massstab, an dem
-die Person ihren Fortschritt misst, und meist prüfungsnäher formuliert als der Modulplan.
-Sie stehen genau einmal, nämlich dort, wo auch die Konzepte und das Lehrmittel stehen. Ein
-Lernziel ohne zugehörige Konzeptnotiz ist entweder eine Lücke im Lehrmittel oder eine
-fehlende Notiz - beides muss sichtbar sein, und zwar unter „Lücken im Lehrmittel" und
-„Noch ohne Notiz". Die Lernziel-Liste selbst bleibt schlicht: unter einem Lernziel stehen
-weder Notiz-Links noch ein Stand.
+**Lernziele wörtlich und vollständig, jedes an seinem Ort.** Die Lernziele der PVA stehen
+in der LE-Übersicht, wo auch die Konzepte und das Lehrmittel stehen. Sie sind der
+Massstab, an dem die Person ihren Fortschritt misst, und meist prüfungsnäher formuliert
+als der Modulplan. Die Lernziele eines einzelnen Auftrags stehen in der Vorbereitungsnotiz
+bei ihrem Auftrag, wo er bearbeitet wird. Jedes Lernziel steht genau einmal. Ein Lernziel
+ohne zugehörige Konzeptnotiz ist entweder eine Lücke im Lehrmittel oder eine fehlende
+Notiz - beides muss sichtbar sein, und zwar in der LE-Übersicht unter „Lücken im
+Lehrmittel" und „Noch ohne Notiz". Die Lernziel-Listen selbst bleiben schlicht: unter
+einem Lernziel stehen weder Notiz-Links noch ein Stand.
 
 **Aufträge in die PVA-Ordner.** Was im Auftrag als Handlung steht - installieren, lesen,
 Kontrollfragen lösen, im Forum fragen, abgeben - wird zur Checkliste in der
-Vorbereitungsnotiz. Erledigtes als erledigt markieren. Nach der Präsenz wandern die
-Folgeaufgaben in die Nachbereitungsnotiz.
+Vorbereitungsnotiz: je Auftrag eine Zeile, seine Schritte kurz darunter, ohne Verweise und
+Anmerkungen. Erledigtes als erledigt markieren. Nach der Präsenz wandern die Folgeaufgaben
+in die Nachbereitungsnotiz.
 
 **Den roten Faden des Kapitels mitnehmen.** Gute Lehrmittel bauen ein Kapitel um eine Idee
 herum. Wenn das Buch zwei Begriffe aus derselben Herleitung gewinnt oder ein
@@ -188,7 +208,8 @@ Spickzettel übernimmt daraus pro Lerneinheit einen geprüften Auszug.
 
 **Der Vault gewinnt bei Äusserlichkeiten.** Hat der Vault eine eigene Schreibweise für
 Tags, Überschriften, Tabellenspalten oder Zeitangaben, folgen neue Dateien dem Vault.
-Bestehende Tabellen werden ergänzt, nicht umgebaut (siehe `references/dateiformate.md`).
+Bestehende Tabellen werden ergänzt, nicht umgebaut. Was eine neue Datei trotzdem nicht aus
+älteren übernimmt, steht in `references/dateiformate.md` unter „Bestehender Vault".
 
 Beim Schreiben langer Markdown-Dateien den Write-Tool verwenden, keine Bash-Heredocs:
 LaTeX, Backticks und Anführungszeichen lassen Heredocs regelmässig scheitern.
@@ -198,12 +219,18 @@ LaTeX, Backticks und Anführungszeichen lassen Heredocs regelmässig scheitern.
 ## Häufige Fehler
 
 **Die Konzeptnotizen nebenbei schreiben.** Der Leseauftrag ist der grösste Teil der Arbeit
-und hat eigene Regeln. Wer ihn zwischen Checkliste und Lesetabelle miterledigt, liefert
-verdichtete Stichworte statt Erklärungen.
+und hat eigene Regeln. Wer ihn zwischen Checkliste und Auftragsabschnitten miterledigt,
+liefert verdichtete Stichworte statt Erklärungen.
 
-**Lernziele in die Vorbereitungsnotiz kopieren.** Sie stehen dann doppelt und laufen
-auseinander, sobald eines nachgetragen wird. Die Vorbereitungsnotiz verlinkt die
-LE-Übersicht, mehr nicht.
+**Lernziele am falschen Ort.** Die Lernziele der PVA in die Vorbereitungsnotiz kopieren:
+Sie stehen dann doppelt und laufen auseinander, sobald eines nachgetragen wird. Oder die
+Lernziele einzelner Aufträge in die LE-Übersicht stellen: Die Liste dort wird doppelt so
+lang, mit engeren Fassungen derselben Ziele und mit Zielen ohne Stoff.
+
+**Die Lektüre in der Vorbereitungsnotiz ausbreiten.** Kapiteltabellen, Seiten, Gewichte
+und „Stoff dazu"-Verweise in der Checkliste machen sie lang und unübersichtlich. Die
+Person bearbeitet dort Aufträge. Die Theorie liest sie in der LE-Übersicht und den
+Konzeptnotizen, und von dort geht sie ins Lehrmittel.
 
 **Eine PVA-Übersichtsdatei anlegen.** Ein Hub mit Termin und drei Links auf Nachbarordner
 ist ein Klick ohne Inhalt. Die Ordnerstruktur einer PVA ist selbsterklärend.

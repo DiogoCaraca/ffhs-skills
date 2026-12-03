@@ -17,12 +17,16 @@ lesen, um sich zurechtzufinden.
 Die Formate gelten für neue Vaults und für alles, was ein Vault offen lässt. Hat ein Vault
 schon eine eigene Schreibweise für Tags, Überschriften, Tabellenspalten oder Zeitangaben,
 folgen neue Dateien dem Vault: Einheitlichkeit im Vault zählt mehr als Übereinstimmung mit
-diesem Dokument. Bestehende Tabellen (Lesetabelle, Kapitellandkarte, Vergleichstabellen)
-werden ergänzt, nicht umgebaut. Eine Spalte oder ein Abschnitt, den dieses Dokument
-vorsieht und der noch fehlt, darf angefügt werden, etwa die Spalte `Gewicht`. Was am Format
-abweicht und stört, gehört in den Bericht, nicht in einen stillen Umbau. Ein sachlicher
-Fehler in einer bestehenden Datei (eine falsche Kapitelangabe) wird berichtigt und im
-Bericht genannt.
+diesem Dokument. Bestehende Tabellen (Kapitellandkarte, Vergleichstabellen) werden
+ergänzt, nicht umgebaut. Eine Spalte oder ein Abschnitt, den dieses Dokument vorsieht und
+der noch fehlt, darf angefügt werden. Was am Format abweicht und stört, gehört in den
+Bericht, nicht in einen stillen Umbau. Ein sachlicher Fehler in einer bestehenden Datei
+(eine falsche Kapitelangabe) wird berichtigt und im Bericht genannt.
+
+Drei Dinge übernimmt eine neue Datei nicht, auch wenn ältere Dateien des Vaults sie haben:
+Zeilen unter den Lernzielen, Lernziele einzelner Aufträge in der LE-Übersicht und einen
+Abschnitt `## Lektüre` in der Vorbereitungsnotiz. Die älteren Dateien bleiben, wie sie
+sind, und werden an diesen Stellen nicht ergänzt.
 
 ---
 
@@ -108,11 +112,11 @@ $$\cos\varphi = \frac{v \cdot w}{\|v\|\,\|w\|} \qquad \sin\varphi = \frac{\det(v
 
 | Abschnitt | Inhalt |
 |---|---|
-| `## Lernziele` | wörtlich aus dem Auftrag, als Checkliste. Ein Lernziel, das nur ein Leseauftrag nennt, steht mit Vermerk in derselben Liste. Jedes Lernziel ist eine Zeile, darunter steht nichts: keine Notiz-Links, kein „Noch offen". Welche Notizen es gibt, zeigen `## Überblick` und `## Konzepte`, was fehlt, steht unter „Noch ohne Notiz" und „Lücken im Lehrmittel". Stehen in einem älteren Vault schon Zeilen unter den Lernzielen, bleiben sie, werden aber nicht ergänzt. |
+| `## Lernziele` | die Lernziele der PVA, wörtlich aus dem Überblick des Vorbereitungsauftrags, als Checkliste. Lernziele, die nur ein einzelner Auftrag nennt (Leseauftrag, Aufgabe, Selbsttest), stehen nicht hier, sondern in der Vorbereitungsnotiz bei ihrem Auftrag. Jedes Lernziel ist eine Zeile, darunter steht nichts: keine Notiz-Links, kein „Noch offen". Welche Notizen es gibt, zeigen `## Überblick` und `## Konzepte`, was fehlt, steht unter „Noch ohne Notiz" und „Lücken im Lehrmittel". |
 | `## Überblick` | Der rote Faden in ein bis zwei Absätzen Klartext, für jemanden, der den Stoff noch nicht kennt: worum es geht, welches Problem die Lerneinheit löst, wie die Konzepte aufeinander aufbauen. Jede Konzeptnotiz ist an der Stelle verlinkt, an der sie im Gedankengang vorkommt. Das ergibt die Lesereihenfolge. Greift der Gedankengang auf eine spätere Notiz vor, steht sie als eigene Zeile „Lesereihenfolge" darunter. Dann die Zeile „Vorausgesetzt": was das Kapitel aus früheren Kapiteln als bekannt annimmt, in wenigen Sätzen mit Fundstelle. |
 | `## Konzepte` | die Notizen gruppiert, dazu die Tabellen, die mehrere Begriffe nebeneinanderstellen: Vergleiche (drei Verfahren nach denselben Kriterien) und Zuordnungen (welche Lage verlangt welches Verfahren). Unter „Noch ohne Notiz" die Begriffe, die ein Lernziel verlangt und die noch keine Notiz haben. |
 | `## Merksatz` | optional, nur wenn das Kapitel wirklich eine tragende Idee hat: eine Aussage des Buchs aus dem Kern-Stoff, mit Seite, ohne eigene Übertragung. Höchstens einer pro Lerneinheit, sonst ist es keiner. |
-| `## Lehrmittel` | Fundstellen mit Kapitel und Seite. Stoff, den ein Lernziel braucht und der ausserhalb der genannten Kapitel steht, als Zeile mit dem Vermerk *(ausserhalb Auftrag)*. Darunter `### Lücken im Lehrmittel`, wenn es welche gibt: je Lernziel ohne Fundstelle ein Satz mit Suchrichtung. Trefferzahlen und Suchbelege stehen in der Kapitellandkarte. |
+| `## Lehrmittel` | Fundstellen mit Kapitel und Seite, darüber der Kapitelversatz, falls Auftrag und Buch abweichen. Von hier und von den Quellenzeilen der Konzeptnotizen aus geht die Person ins Lehrmittel, eine Lesetabelle in der Vorbereitungsnotiz gibt es nicht. Stoff, den ein Lernziel braucht und der ausserhalb der genannten Kapitel steht, als Zeile mit dem Vermerk *(ausserhalb Auftrag)*. Darunter `### Lücken im Lehrmittel`, wenn es welche gibt: je Lernziel ohne Fundstelle ein Satz mit Suchrichtung. Trefferzahlen und Suchbelege stehen in der Kapitellandkarte. |
 
 Der Überblick erklärt nichts im Detail, das tun die Konzeptnotizen. Er sagt, wie die Teile
 zusammengehören, damit man weiss, womit man anfängt und warum das Nächste folgt. Ein
@@ -127,7 +131,7 @@ ersten Leseauftrag und deckt ab, was gelesen wurde.
 ## PVA-Dateien
 
 **Drei** Dateien pro Präsenzveranstaltung, in drei Phasenordnern. Sie sind so lang, wie
-Aufträge und Lesetabelle es verlangen, und enthalten sonst nichts.
+die Aufträge und ihre Bearbeitung es verlangen, und enthalten sonst nichts.
 
 ```
 03_PVA/PVA1/
@@ -141,64 +145,95 @@ Nachbarordner trägt, ist ein Klick ohne Inhalt - die Struktur einer PVA ist
 selbsterklärend. Termin und Fragen stehen in den Präsenznotizen, die Lerneinheit im
 Frontmatter.
 
-**Diese Ordner sind Arbeitsablagen.** Sie tragen, was **abzuarbeiten** ist. Lernziele,
-Theorie und Lehrmittel-Lücken stehen in der LE-Übersicht und den Konzeptnotizen - dort
-sucht man sie im Semester und vor der Prüfung. Eine PVA-Datei, die man nach der Präsenz
-noch braucht, ist falsch geschnitten.
+**Diese Ordner sind Arbeitsablagen.** Sie tragen, was **abzuarbeiten** ist: die Aufträge,
+deren eigene Lernziele und ihre Bearbeitung. Die Lernziele der PVA, die Theorie, die
+Fundstellen im Lehrmittel und dessen Lücken stehen in der LE-Übersicht und den
+Konzeptnotizen - dort sucht man sie im Semester und vor der Prüfung.
 
 ### PVAx - Vorbereitung
 
+Hier werden Aufträge bearbeitet, nichts sonst. Die Theorie liest die Person in der
+LE-Übersicht und den Konzeptnotizen, und von dort geht sie ins Lehrmittel.
+
 ```markdown
 ---
-pva: 1
+pva: 3
 phase: Vorbereitung
-LE: 1
-tags: [<modulcode>/pva, <modulcode>/pva1]
+LE: 3
+tags: [<modulcode>/pva, <modulcode>/pva3]
 ---
 
-# PVA1 - Vorbereitung
+# PVA3 - Vorbereitung
 
-Lernziele und Theorie: [[LE1 - Uebersicht]]
+Lernziele und Theorie: [[LE3 - Uebersicht]]
 
 ## Aufträge
 
-- [x] Python installieren (Anaconda mit Jupyter Notebook)
-- [x] Einführungsvideos anschauen
-- [ ] Theorielektüre Socher, siehe unten
-- [ ] Kontrollfragen lösen
-- [ ] Offene Fragen im Forum diskutieren
+- [x] Video Firewall Grundlagen
+- [ ] Leseauftrag Eckert
+- [ ] Selbsttest Netzwerksicherheit
+- [ ] Präsentation Betriebssystemhärtung
+  - [ ] Massnahmen für Server, Client und Cloud sammeln
+  - [ ] Höchstens fünf Folien erstellen
+  - [ ] Als PDF abgeben
+- [ ] KI-Aufgabe Hardening und Log-Analyse
 
-## Lektüre Socher
+## Leseauftrag Eckert
 
-Der Auftrag nennt Kapitel 8 und 9. **Im Buch sind es 9 und 10** - die 2. Auflage hat ein
-Kapitel zur Wahrscheinlichkeitsrechnung eingeschoben.
+**Lernziele**
 
-Die Konzeptnotizen fassen zusammen, was als Kern oder Überblick markiert ist.
+- [ ] Ich kann den Nutzen von IPsec grob beschreiben.
 
-| Kapitel | Titel | Seiten | Gewicht | |
-|---|---|---|---|---|
-| 9.1 | Einführung | 193 | überspringen | [ ] |
-| 9.2 | Vektoren | 194-201 | Kern | [ ] |
-| 9.3 | Winkel, Skalarprodukt und Determinante | 202-205 | Kern | [ ] |
-| 9.3 | darin: Herleitung der Additionstheoreme | 204 | überspringen | [ ] |
+## Präsentation Betriebssystemhärtung
 
-## Bearbeitung
+**Lernziele**
+
+- [ ] Ich kann grundlegende Hardening-Massnahmen für Server, Client und Cloud erläutern.
+- [ ] Ich kann die Bedeutung der Reduktion der Angriffsfläche für die Systemsicherheit begründen.
+
+Folien: [[Betriebssystemhaertung_4.pdf]]
+
+## KI-Aufgabe Hardening und Log-Analyse
+
+**Lernziele**
+
+- [ ] Ich kann KI-Werkzeuge für eine Hardening-Checkliste und eine einfache Log-Zusammenfassung nutzen.
+
+### Hardening-Checkliste
+
+
+
+### Log-Zusammenfassung
+
+
 ```
 
 | Abschnitt | Inhalt |
 |---|---|
-| Kopfzeile | ein Link auf die LE-Übersicht - dort stehen die Lernziele |
-| `## Aufträge` | die Handlungsschritte des Auftrags als Checkliste, Erledigtes abgehakt |
-| `## Lektüre <Buch>` | Kapiteltabelle mit Häkchenspalte, darüber der Kapitelversatz falls vorhanden und der Satz, dass die Notizen Kern und Überblick zusammenfassen. Spalte `Gewicht` aus dem Lernziel-Abgleich des Skills `leseauftrag`: **Kern** (lesen lohnt sich, die Notizen erklären es), **Überblick** (überfliegen genügt), **überspringen** (dient keinem Lernziel). Wechselt das Gewicht innerhalb eines Kapitels, bekommt der abweichende Teil eine eigene Zeile „darin: ...". Kapitel, die nicht abgeglichen wurden, bleiben in der Spalte leer. Stellen ausserhalb der genannten Kapitel, die ein Auftrag verlangt, stehen als eigene Zeilen am Ende, mit dem Vermerk *(ausserhalb Auftrag)*. |
-| `## Bearbeitung` | Platz für Notizen beim Abarbeiten. Verlangt ein Auftrag ein schriftliches Ergebnis (Begriffsliste, Szenarien), bekommt es hier eine leere `###`-Überschrift, auf die der Auftrag verlinkt. |
+| Kopfzeile | ein Link auf die LE-Übersicht - dort stehen die Lernziele der PVA und die Theorie |
+| `## Aufträge` | je Auftrag eine Zeile mit seinem Namen, Erledigtes abgehakt. Nennt ein Auftrag mehrere Schritte, stehen sie eingerückt darunter, je eine kurze Zeile. Sonst nichts: keine Wikilinks, keine Sprungmarken, keine Stoffhinweise, keine Aufwands- und Zeitangaben, keine Anmerkungen. |
+| `## <Auftrag>` | ein Abschnitt je Auftrag, in der Reihenfolge der Checkliste, mit dem Namen aus der Checkliste als Überschrift. Zuerst unter `**Lernziele**` die Lernziele, die der Auftrag selbst nennt, wörtlich als Checkliste, je eine Zeile und nichts darunter. Dann die Bearbeitung. |
 
-**Nicht enthalten:** Lernziele (stehen in der LE-Übersicht), Lehrmittel-Lücken (ebenfalls
-dort), Aufwandsangaben (ausser die bisherigen Vorbereitungsnotizen des Vaults führen sie),
-Hinweise auf Kurztests oder Notengewichte, organisatorische Fragenlisten.
+Was unter den Lernzielen steht, hängt von der Art des Auftrags ab:
 
-Eine Ausnahme: Verlangt ein Auftrag Stoff, der nicht in der Lektüre steht, bekommt er
-einen Hinweis, wo der Stoff zu finden ist („Stoff dazu: [[Netzwerkbedrohungen]]" oder
-„Stoff dazu: Kap. 3.3.1, siehe LE-Übersicht").
+| Der Auftrag verlangt | Bearbeitung |
+|---|---|
+| Geschriebenes in der Notiz (Bulletpoints, Begriffsliste, Konzept, Text) | Platz dafür, leer gelassen. Verlangt der Auftrag mehrere Ergebnisse, je eine leere `###`-Überschrift. |
+| ein eigenes Dokument (Folien, PDF, Word) | ein Link auf das Dokument. Es liegt im selben Ordner wie die Vorbereitungsnotiz. Der Link steht, sobald die Datei dort liegt oder der Auftrag den Dateinamen vorgibt. |
+| nichts Geschriebenes (Lektüre, Video, Selbsttest, Forum) | nichts, oder eine Anmerkung in einer Zeile, etwa eine Abgabefrist |
+
+Ein Auftrag ohne eigene Lernziele und ohne Bearbeitung bekommt keinen Abschnitt, die Zeile
+in der Checkliste genügt (im Beispiel das Video und der Selbsttest).
+
+**Nicht enthalten:**
+
+- die Lernziele der PVA: Sie stehen in der LE-Übersicht.
+- ein Abschnitt zur Lektüre: keine Kapiteltabelle, keine Seiten, keine Gewichte, kein
+  Kapitelversatz. Fundstellen und Versatz stehen in der LE-Übersicht unter `## Lehrmittel`
+  und in der Kapitellandkarte, die Gewichtung ebenfalls in der Kapitellandkarte.
+- Hinweise, in welcher Notiz oder welchem Kapitel der Stoff zu einem Auftrag steht.
+- Lehrmittel-Lücken, Aufwandsangaben, Hinweise auf Kurztests oder Notengewichte,
+  organisatorische Fragenlisten.
 
 ### PVAx - Praesenznotizen
 
@@ -285,8 +320,36 @@ Pro Lehrmittel eine Datei in `07_Quellen`. Enthält:
 5. **Nicht im Buch**: Liste der Lernziele ohne Fundstelle
 6. Eigenheiten (Programmiersprache des Buchs, wo die Lösungen liegen, Druckfehler und im PDF
    verstümmelte Stellen mit Seite)
+7. **Gewichtung**: je gelesenem Kapitel eine Tabelle Block / Seiten / Gewicht, am Ende der
+   Datei
 
 Nur eintragen, was tatsächlich im Inhalts- oder Sachwortverzeichnis gefunden wurde.
+
+Die Gewichtung ist das Gedächtnis des Skills `leseauftrag`, nicht Lesestoff für die Person.
+Wer dasselbe Kapitel später wieder braucht (eine Notiz neu schreiben, ein weiteres
+Lernziel), findet die Seiten, ohne das Kapitel noch einmal ganz zu lesen.
+
+```markdown
+## Gewichtung
+
+### Kapitel 9
+
+Gewichtet für: PVA1
+
+| Block | Seiten | Gewicht |
+|---|---|---|
+| 9.1 Einführung | 193 | überspringen |
+| 9.2 Vektoren | 194-201 | Kern |
+| 9.3 Winkel, Skalarprodukt und Determinante | 202-205 | Kern |
+| 9.3 darin: Herleitung der Additionstheoreme | 204 | überspringen |
+```
+
+Die Blöcke sind so fein geschnitten, wie das Gewicht wechselt, ein abweichender Teil
+bekommt eine eigene Zeile „darin: ...". Die Zeile „Gewichtet für" nennt die PVA oder die
+Aufträge, gegen deren Lernziele gewichtet wurde. Wird ein Kapitel für weitere Lernziele
+neu gewichtet, bleibt es bei einer Tabelle: Ein Block trägt das höchste Gewicht, das er
+bisher bekommen hat, und „Gewichtet für" wird ergänzt. „überspringen" heisst also: Kein
+Lernziel hat den Block bisher gebraucht.
 
 ---
 

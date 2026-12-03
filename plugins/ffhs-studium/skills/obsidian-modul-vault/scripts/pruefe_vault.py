@@ -90,6 +90,8 @@ def main() -> int:
     # 3 - Wikilinks ins Leere
     print("\n3. Wikilinks")
     vorhanden = set(nach_name)
+    # Links auf Dokumente neben den Notizen (Folien, PDF) nennen die Endung mit.
+    vorhanden |= {p.name for p in alle_pfade(vault) if p.is_file() and p.suffix != ".md"}
     ziele = defaultdict(set)
     for p in dateien:
         text = p.read_text(encoding="utf-8", errors="replace")

@@ -62,7 +62,7 @@ Vor der ersten Frage die Quellen lesen:
 | Konzeptnotiz zum Thema und ihre direkten Links | `02_Konzepte` | was die Person gelesen hat, Begriffe und Notation des Vaults |
 | LE-Übersicht | `01_Lerneinheiten` | Lernziel wörtlich, Überblick, Zeile „Vorausgesetzt" |
 | Buchstelle | Quellenzeile der Notiz, Kapitellandkarte in `07_Quellen`, Lehrmittel-PDF | Kernaussagen mit Seite, Beispiele, Aufgaben |
-| Selbsttest, Aufgaben | Vorbereitungsnotiz der PVA, Aufgaben im Buch | Stoff für den Prüfstein |
+| Selbsttest, Aufgaben, Lernziele einzelner Aufträge | Vorbereitungsnotiz der PVA, Aufgaben im Buch | Stoff für den Prüfstein, engere Fassung des Lernziels |
 
 Der Vault liegt im Arbeitsverzeichnis oder darunter, erkennbar am Ordner `02_Konzepte`.
 Gibt es mehrere Module, entscheidet das Thema. Bleibt es offen, fragen. Das Lehrmittel-PDF
@@ -270,7 +270,7 @@ Dann **eine** Frage, was davon in den Vault soll, mit den Vorschlägen, die pass
 | offener Punkt | etwas blieb ungeklärt, das die Person selbst nachlesen will | `## Offen` der Konzeptnotiz als Checkbox, vor `## Quelle` |
 | Frage für die Präsenz | das Lehrmittel klärt es nicht | `## Fragen für die Präsenz` in der Präsenznotiz der nächsten PVA |
 | Ergänzung der Notiz | der Gedanke, der es gelöst hat, steht im Buch, fehlt aber in der Notiz, oder die Notiz ist an einer Stelle ungenau oder falsch | genau diese Stelle in `## Theorie`, nach den Regeln in `leseauftrag/references/konzeptnotiz.md`, Seite unter `## Quelle` nachtragen |
-| Lernziel abhaken | die Session deckt das ganze Lernziel ab und der Prüfstein ist gelöst | Checkbox in der LE-Übersicht |
+| Lernziel abhaken | die Session deckt das ganze Lernziel ab und der Prüfstein ist gelöst | Checkbox dort, wo das Lernziel steht: LE-Übersicht oder Vorbereitungsnotiz |
 
 Geschrieben wird nur, was die Person bestätigt. Die Notiz bekommt eine Ergänzung an einer
 Stelle. Hält die Person die ganze Notiz für unbrauchbar, ist das ein Fall für

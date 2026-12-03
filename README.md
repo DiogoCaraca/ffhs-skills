@@ -35,8 +35,9 @@ den Skill-Namen musst du nicht kennen.
 Du gibst den Vorbereitungsauftrag aus Moodle rein (Lernziele, Aufträge, Leseauftrag).
 Der Skill trägt ihn in den Vault ein:
 
-- die Lernziele wörtlich als Checkliste in die LE-Übersicht
-- die Vorbereitungsnotiz zur PVA mit allen Aufträgen und der Lesetabelle
+- die Lernziele der PVA wörtlich als Checkliste in die LE-Übersicht
+- die Vorbereitungsnotiz zur PVA: oben die Aufträge als kurze Checkliste, darunter je
+  Auftrag seine eigenen Lernziele und der Platz für die Bearbeitung
 - Präsenz- und Nachbereitungsnotiz
 - ein fortlaufendes Python-Cheatsheet
 

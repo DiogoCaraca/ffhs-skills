@@ -141,9 +141,10 @@ drei Links auf die Nachbarordner trägt, ist ein Klick ohne Inhalt. Termin und F
 in den Präsenznotizen, die zugehörige Lerneinheit im Frontmatter (`LE:`).
 
 **Die PVA-Ordner sind Arbeitsablagen, keine Inhaltsablagen.** Sie tragen, was
-**abzuarbeiten** ist. Lernziele, Theorie und Lehrmittel-Lücken gehören in die LE-Übersicht
-und die Konzeptnotizen - dort sucht man sie im Semester und vor der Prüfung. Lernziele
-stehen genau einmal, nämlich in der LE-Übersicht; die Vorbereitungsnotiz verlinkt sie nur.
+**abzuarbeiten** ist. Die Lernziele der PVA, Theorie und Lehrmittel-Lücken gehören in die
+LE-Übersicht und die Konzeptnotizen - dort sucht man sie im Semester und vor der Prüfung.
+Jedes Lernziel steht genau einmal: die der PVA in der LE-Übersicht, die eines einzelnen
+Auftrags in der Vorbereitungsnotiz bei diesem Auftrag.
 
 **PVA und LE sind zwei getrennte Achsen - nicht 1:1.** `01_Lerneinheiten` + `02_Konzepte`
 tragen den **Inhalt**, `03_PVA` den **Ablauf**. Eine PVA kann mehrere LEs abdecken und
@@ -233,11 +234,12 @@ Klartext erklärt, kein Spickzettel. Beim Gerüstbau werden nur zwei bis drei
 Musternotizen angelegt; der Rest bleibt als `[[Wikilink]]` ohne Datei - Obsidian zeigt sie
 ausgegraut, ein Klick legt sie an. Das ergibt eine automatische Arbeitsliste.
 
-**PVA-Dateien bleiben minimal.** Die Vorbereitungsnotiz trägt die Auftragsschritte als
-Checkliste und die Lesetabelle, sonst nichts. Die Präsenznotiz ist fast leer, weil
-währenddessen hineingeschrieben wird. Keine Lernziele (die stehen in der LE-Übersicht),
-keine Hinweise auf Kurztests, Notengewichte oder Aufwand - das steht im Modulplan kompakt
-und im Prüfungsordner.
+**PVA-Dateien bleiben minimal.** Die Vorbereitungsnotiz trägt die Aufträge als kurze
+Checkliste und je Auftrag dessen eigene Lernziele und die Bearbeitung, sonst nichts. Die
+Präsenznotiz ist fast leer, weil währenddessen hineingeschrieben wird. Keine Lernziele der
+PVA (die stehen in der LE-Übersicht), kein Abschnitt zur Lektüre, keine Hinweise auf
+Kurztests, Notengewichte oder Aufwand - das steht im Modulplan kompakt und im
+Prüfungsordner.
 
 **Sprachliche Signale des Modulplans ernst nehmen.** Steht dort "Nutzen und Grenzen",
 "einordnen", "abgrenzen" oder "begründen", ist das die Aufgabenform der Prüfung. Baue die
